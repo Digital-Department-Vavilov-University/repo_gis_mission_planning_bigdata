@@ -1,0 +1,7 @@
+zone_id,mission_id,estimated_duration_min,coverage_quality,route_efficiency,urgency_window_h,distance_m
+Z01,M101,8,0.95,0.93,48,960
+Z02,M102,9,0.91,0.89,24,1030
+Z03,M103,11,0.87,0.84,12,1170
+Z04,M104,12,0.83,0.80,8,1240
+Z05,M105,8,0.94,0.92,36,980
+Z06,M106,10,0.88,0.86,18,1110
